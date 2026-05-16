@@ -174,7 +174,7 @@ A transformer-based NLP project focused on multilingual language translation and
 
 # 📊 GitHub Stats
 
-```md
+
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mandala-Varshith&show_icons=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Varshith-Mandala&layout=compact)
@@ -217,3 +217,20 @@ Actively preparing for:
 # 🎯 Long-Term Vision
 
 To become a strong AI engineer capable of building scalable machine learning systems that solve real-world problems.
+
+# 🔗 Connect With Me
+GitHub
+
+https://github.com/Varshith-Mandala
+
+LinkedIn
+
+https://linkedin.com/in/mandalavarshith
+
+Instagram
+
+https://instagram.com/varshithhhh_
+
+Email
+
+varshithmandala169@gmail.com
